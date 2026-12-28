@@ -55,6 +55,49 @@ next artefact. Code here runs offline where possible, uses fixed seeds,
 states its limitations in the README, and labels synthetic data as
 synthetic. If a number appears in a README, you can reproduce it.
 
+## Skills
+
+- **Preference learning and evals.** Bradley-Terry and scalar reward
+  models, calibration, exposure and selection bias, offline-to-online
+  evaluation, and designing logging so feedback can be debiased later.
+- **Recommender and ML systems.** Ranking and slate construction,
+  candidate generation, feedback loops, experimentation, and shipping
+  model changes behind eval gates.
+- **Agentic systems.** Retrieval agents, tool use, citation-grounded
+  answers with abstention, structured feedback capture, and APIs and MCP
+  style interfaces for agents.
+- **Product engineering.** iOS and mobile background, backend services,
+  APIs, and end-to-end features from interface to instrumentation.
+
+## Stack
+
+- **Languages:** Python, Swift, TypeScript and JavaScript, SQL
+- **ML and data:** PyTorch, Hugging Face, scikit-learn, pandas, NumPy,
+  evaluation harnesses with fixed seeds and reproducible runs
+- **Backend and APIs:** REST APIs, service design, experimentation and
+  logging pipelines
+- **Mobile:** iOS, SwiftUI and UIKit
+- **Tools:** Git, GitHub, Gradio, LaTeX, Linux
+
+## Projects
+
+- **[Bradley-Terry preference miscalibration](https://github.com/cocoraven/bradley-terry-preference-miscalibration)**
+  Reproducible simulations showing how reason-compressed cycles and
+  self-selected exposure miscalibrate scalar preference models.
+  Standard library Python, fixed seed, results and limitations in the
+  README.
+- **[Preference feedback, synthetic dataset](https://huggingface.co/datasets/nanditatomar/preference-feedback-synthetic)**
+  Synthetic pairwise preference data with known ground truth, built to
+  test exposure-aware and reason-aware evaluation. Full schema,
+  provenance, and limitations on the dataset card.
+- **[Bradley-Terry miscalibration Space](https://huggingface.co/spaces/nanditatomar/bradley-terry-miscalibration)**
+  Interactive version of the simulation: move the cycle strength and
+  exposure sliders and watch calibration break and recover.
+- **Feedback-aware retrieval, work area.** Retrieval agents that cite,
+  abstain on thin evidence, and log corrections as structured
+  preference signals. Building in this area; public artefacts will be
+  linked here as they ship.
+
 ## Elsewhere
 
 - Hugging Face: [@nanditatomar](https://huggingface.co/nanditatomar) -
