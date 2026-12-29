@@ -2,13 +2,10 @@
 
 # Nandita Tomar
 
-**Your preference data is lying to you.**
 
-I am a software engineer in Bengaluru building in public on preference
-learning and evaluation: how production systems select which pairs get
-compared, compress *why* the winner won into one bit, and shift what users
-prefer next. Then the model trained on that feedback gets graded on labels
-the same system produced.
+
+I am a software engineer interested in preference
+learning and evaluation.
 
 Select. Compress. Drift. Most of my work is making those three distortions
 visible, measurable, and runnable.
@@ -48,12 +45,6 @@ checkable in a few hundred lines, not an effect size for any real product.
   behind eval gates, interfaces that stay stable while stand-ins become
   real models.
 
-## How I build
-
-One thesis, then a loop: artefact, write-up, demo, distribution, feedback,
-next artefact. Code here runs offline where possible, uses fixed seeds,
-states its limitations in the README, and labels synthetic data as
-synthetic. If a number appears in a README, you can reproduce it.
 
 ## Skills
 
